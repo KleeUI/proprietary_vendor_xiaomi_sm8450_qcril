@@ -1,0 +1,18 @@
+//
+// Proprietary QCRIL database migrations extracted from the Xiaomi 12 vendor
+// image. KleeUI does not claim authorship or grant additional rights to them.
+//
+
+soong_namespace {}
+
+filegroup {
+    name: "proprietary_rildb_config_sql_files",
+    srcs: ["config/*.sql"],
+    visibility: ["//visibility:public"],
+}
+
+filegroup {
+    name: "proprietary_rildb_other_sql_files",
+    srcs: ["other/*.sql"],
+    visibility: ["//visibility:public"],
+}
